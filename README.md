@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi there! 👋 I'm Pooja
 
-<!--
-**pooja23-sp/pooja23-sp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm passionate about Data Analytics and interested in turning raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎓 Pursuing BCA
+- 📊 Aspiring Data Analyst
+- 🌱 Learning Python, SQL, Excel and Power BI
+- 🎯 Goal: Solving real-world business problems as a Data Analyst in an MNC
+
+🛠️ Skills & Tools
+
+- Python
+- SQL
+- Excel
+- Power BI
+- Pandas
+- NumPy
+- Statistics
+
+📈 Currently Learning
+
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- SQL Queries
+- Power BI Dashboards
+
+🤝 Connect With Me
+
+- GitHub: 
+- LinkedIn: 
