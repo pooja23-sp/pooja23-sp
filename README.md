@@ -31,5 +31,4 @@ I'm passionate about Data Analytics and interested in turning raw data into mean
 
 🤝 Connect With Me
 
-- GitHub: 
-- LinkedIn: 
+- GitHub: https://github.com/pooja23-sp
